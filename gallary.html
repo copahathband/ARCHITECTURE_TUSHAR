@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        body{
+    background-image:url(55666.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+   }   
+   .full-box{
+    display: none;
+    position: fixed;
+    top: 0;left: 0;
+    width: 100%;height: 100%;
+    background:rgba(0,0,0,9) ;
+    z-index: 1000;
+    justify-content: center;
+    align-items: center;
+   } 
+   .full-box img{
+    max-width: 90%;
+    max-height: 90%;
+   }
+   .close-btn{
+    position: absolute;
+    top: 20px; right: 30px;
+    color: white;
+    font-size:40px;
+    cursor: pointer; 
+   }
+    </style>
+<title>Gallery</title>
+</head>
+<body>
+
+<h1>Project Gallery</h1>
+
+  
+<div id="fullbox" class="full-box">
+    <span class="close-btn" onclick="closeFull()">& timess</span>
+    <img id="fullImg" src="" alt="Full view">
+</div>
+<div class="gallary">
+<img   src="Green Home Office Virtual Background _ 5 Zoom Virtual Backgrounds _ Backdrop _ Office Background _ Microsoft Teams _ Facebook _ Google Meet.jpg" width="300" alt="image" class="image"
+        onclick="openFull(this.src)">
+<img src="download (7).jpg" width="300" alt="image" class="image" onclick="openFull(this.src)">
+<img src="download (4).jpg" width="300" alt="image" class="image" onclick="openFull(this.src)">
+<img src="Home.jpg" alt="image" class="image" onclick="openFull(this.src)">
+<img src="download (2).jpg" alt="image" height="300" class="image" onclick="openFull(this.src)">
+</div> 
+<script>
+    var Fullbox = document.getElementById("fullbox")
+    var fullImg = document.getElementById("fullImg")
+    function openFull(pic){
+        fullbox.style.display ="flex";
+        fullImg.src = pic;
+    }
+    function closeFull() {
+        fullbox.style.display = "none"
+        
+    }
+  </script>
+</body>
+</html>

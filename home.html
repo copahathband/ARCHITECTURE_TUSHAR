@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Home</title>
+<style>
+   body{
+    background-image:url("download (5).jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+   }    
+   img{
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 10px;
+   }
+</style>
+</head>
+<body>
+
+<h1>Architecture Studio</h1>
+
+<!--<nav>
+<a href="index.html">Home</a>
+<a href="gallery.html">Gallery</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+</nav>-->
+
+<section>
+<h2>Designing Modern Spaces</h2>
+<p>We create beautiful and innovative architectural designs.</p>
+
+ <script> 
+    function showImage(){
+        var imgContainer = document.getElementById("projectImageContainer");
+        //agr chipa hai to dikhye ,dhik rha hai chipaye
+        if(imgContainer.style.display === "none"){
+            imgContainer.style.display = "block";
+        }else{ imgContainer.style.display = "none";
+
+        }
+    }
+</script>  
+<button onclick="showImage()">View Projects</button>
+<div id="projectImageContainer" style="display: none; margin-top:20px ;">
+ <img src="download (6).jpg" alt="image" name="i1">
+ <img src="Print.jpg" alt="image" name="i1"> </div>
+
+<section>
+<h2>Our Services</h2>
+<ul>
+<li>House Design</li>
+<li>Interior Design</li>
+<li>Commercial Buildings</li>
+</ul>
+</section>
+
+<section>
+<h2>Featured Projects</h2>
+<p>Check our latest architecture projects.</p>
+
+</section>
+
+</body>
+</html>
